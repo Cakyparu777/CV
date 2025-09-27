@@ -1,0 +1,45 @@
+.cover-letter {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.cover-title {
+  font-size: 18px;
+  font-weight: 700;
+  color: #20a39e;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  border-bottom: 3px solid #20a39e;
+  padding-bottom: 6px;
+}
+
+.cover-content {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.cover-paragraph {
+  font-size: 13px;
+  color: #444;
+  line-height: 1.6;
+  margin: 0;
+  text-align: justify;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .cover-letter {
+    gap: 12px;
+  }
+  
+  .cover-title {
+    font-size: 16px;
+  }
+  
+  .cover-paragraph {
+    font-size: 12px;
+  }
+}
